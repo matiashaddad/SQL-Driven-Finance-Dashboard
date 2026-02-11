@@ -1,0 +1,47 @@
+[
+  {
+    "category_id": 2,
+    "category_name": "Rent",
+    "monthly_budget": 1200.0,
+    "total_spent": 1200.0,
+    "avg_transaction_amount": 1200.0,
+    "remaining_budget": 0.0,
+    "budget_usage_percentage": 100.0
+  },
+  {
+    "category_id": 3,
+    "category_name": "Utilities",
+    "monthly_budget": 200.0,
+    "total_spent": 105.0,
+    "avg_transaction_amount": 52.5,
+    "remaining_budget": 95.0,
+    "budget_usage_percentage": 52.5
+  },
+  {
+    "category_id": 4,
+    "category_name": "Entertainment",
+    "monthly_budget": 250.0,
+    "total_spent": 90.0,
+    "avg_transaction_amount": 30.0,
+    "remaining_budget": 160.0,
+    "budget_usage_percentage": 36.0
+  },
+  {
+    "category_id": 1,
+    "category_name": "Groceries",
+    "monthly_budget": 400.0,
+    "total_spent": 120.7,
+    "avg_transaction_amount": 60.35,
+    "remaining_budget": 279.3,
+    "budget_usage_percentage": 30.18
+  },
+  {
+    "category_id": 5,
+    "category_name": "Transport",
+    "monthly_budget": 150.0,
+    "total_spent": 35.0,
+    "avg_transaction_amount": 17.5,
+    "remaining_budget": 115.0,
+    "budget_usage_percentage": 23.33
+  }
+]
